@@ -1,6 +1,6 @@
 # Keyboard sim2sim: two-robot box carry
 
-Two Unitree G1 robots carry a 0.70 x 0.155 x 0.43 m, 1 kg box in MuJoCo. You drive the team with the keyboard: every
+Two Unitree G1 robots carry a long box in MuJoCo. You drive the team with the keyboard: every
 key queues one team skill unit (lift, put down, step forward / backward / left / right, turn), and both robots execute
 it together. Each robot runs its own policy process (a frozen SONIC tracking model plus a residual policy shared by both
 robots) and only sees its own observations.
@@ -49,13 +49,19 @@ python rl_policy/box_transport.py --policy_config checkpoints/box_carry_policy/a
 python scripts/multi_agent_controller.py
 ```
 
-Then press `i` (init pose), `]` (start the policies and release the gantry), and drive the team.
+Then:
+
+1. press `i` in the controller terminal (init pose),
+2. click the simulator window and press `8` a few times to lower the robots on the gantry until their feet are on the
+   ground,
+3. press `]` in the controller terminal (start the policies and release the gantry), and drive the team.
 
 ## Keys
 
 | Key | Action |
 |---|---|
 | `i` | init pose |
+| `8` | lower the robots on the gantry (press in the simulator window) |
 | `]` | start the policies and release the gantry |
 | `r` | lift the box |
 | `f` | put the box down |
@@ -73,7 +79,7 @@ The simulator window shows the state of the team: the unit being executed and th
 and whether it was accepted or ignored (top right), the key map (bottom left), and arrows above the robots (green: unit
 being executed, yellow: queued unit, red flash: ignored key).
 
-Example: `i`, `]`, then `r`, `w`, `w`, `a`, `q`, `f`.
+Example: `i`, `8` until the feet touch the ground, `]`, then `r`, `w`, `w`, `a`, `q`, `f`.
 
 ## Offline check
 
