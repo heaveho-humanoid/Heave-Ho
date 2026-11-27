@@ -1,0 +1,56 @@
+{
+    "in_keys": [
+        "command",
+        "policy",
+        "sonic_base_action_"
+    ],
+    "out_keys": [
+        "command",
+        "policy",
+        [
+            "next",
+            "policy_ood_ratio"
+        ],
+        [
+            "next",
+            "command_ood_ratio"
+        ],
+        [
+            "next",
+            "sonic_base_action__ood_ratio"
+        ],
+        [
+            "next",
+            "policy"
+        ],
+        [
+            "next",
+            "command"
+        ],
+        [
+            "next",
+            "sonic_base_action_"
+        ],
+        "sample_log_prob",
+        "action",
+        "loc",
+        "scale",
+        "priv_pred"
+    ],
+    "in_shapes": [
+        [
+            [
+                1,
+                369
+            ],
+            [
+                1,
+                249
+            ],
+            [
+                1,
+                23
+            ]
+        ]
+    ]
+}

@@ -1,0 +1,15 @@
+ROBOT_SCENE: "data/robots/g1/g1_29dof_rubberhand-dual-skillbox-box0-closer5-even-grip-box155.xml"
+
+ENABLE_ELASTIC_BAND: True
+
+SIMULATE_DT: 0.005
+VIEWER_DT: 0.02
+
+USE_JOYSTICK: 0
+
+num_agents: 2
+agent_prefixes:
+  - "robot_0_"
+  - "robot_1_"
+
+publish_object_names: ["suitcase", "robot_0_pelvis", "robot_1_pelvis"]

@@ -33,6 +33,7 @@
 > [!NOTE]
 > **Code release:** we plan to release the code by the end of December 2026. Watch or star this repository to get notified.
 > A preliminary version of HH-Bench is already available in [`hh_bench/`](hh_bench/).
+> A keyboard-driven sim2sim demo of two-robot box carrying is available in [`sim2sim/`](sim2sim/).
 > In the meantime, videos of all real-world and simulated experiments are on the [project page](https://heaveho-humanoid.github.io/).
 
 ## Abstract
@@ -58,6 +59,7 @@ later; object masses are currently left unset, so set them according to your own
 ## Release Plan
 
 - [x] HH-Bench (preliminary)
+- [x] Keyboard sim2sim demo (two-robot box carry)
 - [ ] HH-Bench official specifications (object masses, success criteria, evaluation scripts)
 - [ ] Training code
 - [ ] Pretrained weights

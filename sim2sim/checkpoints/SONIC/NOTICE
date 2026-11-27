@@ -1,0 +1,4 @@
+The SONIC encoder / decoder ONNX files in this folder (model_encoder.onnx, model_decoder.onnx) are the released
+weights of NVIDIA GEAR SONIC (https://github.com/NVlabs/GR00T-WholeBodyControl), unmodified.
+
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License (see LICENSE in this folder).

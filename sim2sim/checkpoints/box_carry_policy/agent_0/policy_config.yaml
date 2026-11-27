@@ -1,0 +1,224 @@
+observation:
+  policy:
+    root_ang_vel_history:
+      history_steps:
+      - 0
+      noise_std: 0.05
+    projected_gravity_history:
+      history_steps:
+      - 0
+      noise_std: 0.05
+    joint_pos_history:
+      history_steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 8
+      noise_std: 0.015
+    prev_actions:
+      steps: 3
+  command:
+    ref_body_pos_future_local:
+      motion_duration_second: 277.56
+      motion_path: data/motion/g1/skill_library/box1_155/agent_0
+      future_steps: &id001
+      - 1
+      - 2
+      - 8
+      - 16
+      - 32
+      body_names: &id002
+      - pelvis
+      - left_hip_pitch_link
+      - right_hip_pitch_link
+      - left_hip_yaw_link
+      - right_hip_yaw_link
+      - torso_link
+      - left_knee_link
+      - right_knee_link
+      - left_shoulder_pitch_link
+      - right_shoulder_pitch_link
+      - left_ankle_roll_link
+      - right_ankle_roll_link
+      - left_elbow_link
+      - right_elbow_link
+      - left_wrist_yaw_link
+      - right_wrist_yaw_link
+      joint_names: &id003
+      - left_hip_pitch_joint
+      - right_hip_pitch_joint
+      - waist_yaw_joint
+      - left_hip_roll_joint
+      - right_hip_roll_joint
+      - waist_roll_joint
+      - left_hip_yaw_joint
+      - right_hip_yaw_joint
+      - waist_pitch_joint
+      - left_knee_joint
+      - right_knee_joint
+      - left_shoulder_pitch_joint
+      - right_shoulder_pitch_joint
+      - left_ankle_pitch_joint
+      - right_ankle_pitch_joint
+      - left_shoulder_roll_joint
+      - right_shoulder_roll_joint
+      - left_ankle_roll_joint
+      - right_ankle_roll_joint
+      - left_shoulder_yaw_joint
+      - right_shoulder_yaw_joint
+      - left_elbow_joint
+      - right_elbow_joint
+      root_body_name: pelvis
+    ref_joint_pos_future:
+      motion_duration_second: 277.56
+      motion_path: data/motion/g1/skill_library/box1_155/agent_0
+      future_steps: *id001
+      body_names: *id002
+      joint_names: *id003
+      root_body_name: pelvis
+    box_spec:
+      motion_duration_second: 277.56
+      motion_path: data/motion/g1/skill_library/box1_155/agent_0
+      future_steps: *id001
+      body_names: *id002
+      joint_names: *id003
+      root_body_name: pelvis
+      box_size:
+      - 0.7
+      - 0.155
+      - 0.43
+      box_mass: 1.0
+    ref_object_contact_future:
+      motion_duration_second: 277.56
+      motion_path: data/motion/g1/skill_library/box1_155/agent_0
+      future_steps: *id001
+      body_names: *id002
+      joint_names: *id003
+      root_body_name: pelvis
+  sonic_base_action_:
+    sonic_base_action:
+      motion_path: data/motion/g1/skill_library/box1_155/agent_0
+      encoder_path: checkpoints/SONIC/model_encoder.onnx
+      decoder_path: checkpoints/SONIC/model_decoder.onnx
+      output: hdmi
+      last_action_mode: commanded
+      hold_last_frame: false
+      heading_reinit: true
+action_scale:
+  .*_hip_yaw_joint: 0.55
+  .*_hip_roll_joint: 0.35
+  .*_hip_pitch_joint: 0.55
+  .*_knee_joint: 0.35
+  .*_ankle_pitch_joint: 0.44
+  .*_ankle_roll_joint: 0.44
+  waist_roll_joint: 0.44
+  waist_pitch_joint: 0.44
+  waist_yaw_joint: 0.55
+  .*_shoulder_pitch_joint: 0.44
+  .*_shoulder_roll_joint: 0.44
+  .*_shoulder_yaw_joint: 0.44
+  .*_elbow_joint: 0.44
+isaac_joint_names:
+- left_hip_pitch_joint
+- right_hip_pitch_joint
+- waist_yaw_joint
+- left_hip_roll_joint
+- right_hip_roll_joint
+- waist_roll_joint
+- left_hip_yaw_joint
+- right_hip_yaw_joint
+- waist_pitch_joint
+- left_knee_joint
+- right_knee_joint
+- left_shoulder_pitch_joint
+- right_shoulder_pitch_joint
+- left_ankle_pitch_joint
+- right_ankle_pitch_joint
+- left_shoulder_roll_joint
+- right_shoulder_roll_joint
+- left_ankle_roll_joint
+- right_ankle_roll_joint
+- left_shoulder_yaw_joint
+- right_shoulder_yaw_joint
+- left_elbow_joint
+- right_elbow_joint
+- left_wrist_roll_joint
+- right_wrist_roll_joint
+- left_wrist_pitch_joint
+- right_wrist_pitch_joint
+- left_wrist_yaw_joint
+- right_wrist_yaw_joint
+joint_kp:
+  .*_hip_pitch_joint: 99.098428
+  .*_hip_roll_joint: 99.09842777666113
+  .*_hip_yaw_joint: 40.17923847137318
+  .*_knee_joint: 99.09842777666113
+  .*_ankle_pitch_joint: 28.50124619574858
+  .*_ankle_roll_joint: 28.50124619574858
+  waist_roll_joint: 28.50124619574858
+  waist_pitch_joint: 28.50124619574858
+  waist_yaw_joint: 40.17923847137318
+  .*_shoulder_pitch_joint: 14.25062309787429
+  .*_shoulder_roll_joint: 14.25062309787429
+  .*_shoulder_yaw_joint: 14.25062309787429
+  .*_elbow_joint: 14.25062309787429
+  .*_wrist_roll_joint: 14.25062309787429
+  .*_wrist_pitch_joint: 16.77832748089279
+  .*_wrist_yaw_joint: 16.77832748089279
+joint_kd:
+  .*_hip_pitch_joint: 6.308802
+  .*_hip_roll_joint: 6.3088018534966395
+  .*_hip_yaw_joint: 2.5578897650279457
+  .*_knee_joint: 6.3088018534966395
+  .*_ankle_pitch_joint: 1.814445686584846
+  .*_ankle_roll_joint: 1.814445686584846
+  waist_roll_joint: 1.814445686584846
+  waist_pitch_joint: 1.814445686584846
+  waist_yaw_joint: 2.5578897650279457
+  .*_shoulder_pitch_joint: 0.907222843292423
+  .*_shoulder_roll_joint: 0.907222843292423
+  .*_shoulder_yaw_joint: 0.907222843292423
+  .*_elbow_joint: 0.907222843292423
+  .*_wrist_roll_joint: 0.907222843292423
+  .*_wrist_pitch_joint: 1.06814150219
+  .*_wrist_yaw_joint: 1.06814150219
+default_joint_pos:
+  .*_hip_pitch_joint: -0.312
+  .*_knee_joint: 0.669
+  .*_ankle_pitch_joint: -0.363
+  .*_elbow_joint: 0.6
+  left_shoulder_roll_joint: 0.2
+  left_shoulder_pitch_joint: 0.2
+  right_shoulder_roll_joint: -0.2
+  right_shoulder_pitch_joint: 0.2
+  left_wrist_yaw_joint: 0.0
+  right_wrist_yaw_joint: 0.0
+policy_joint_names:
+- left_hip_pitch_joint
+- right_hip_pitch_joint
+- waist_yaw_joint
+- left_hip_roll_joint
+- right_hip_roll_joint
+- waist_roll_joint
+- left_hip_yaw_joint
+- right_hip_yaw_joint
+- waist_pitch_joint
+- left_knee_joint
+- right_knee_joint
+- left_shoulder_pitch_joint
+- right_shoulder_pitch_joint
+- left_ankle_pitch_joint
+- right_ankle_pitch_joint
+- left_shoulder_roll_joint
+- right_shoulder_roll_joint
+- left_ankle_roll_joint
+- right_ankle_roll_joint
+- left_shoulder_yaw_joint
+- right_shoulder_yaw_joint
+- left_elbow_joint
+- right_elbow_joint
+agent_idx: 0
+num_agents: 2
+motion_path: data/motion/g1/skill_library/box1_155/agent_0

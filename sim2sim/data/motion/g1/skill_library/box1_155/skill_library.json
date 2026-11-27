@@ -1,0 +1,81 @@
+{
+  "fps": 50,
+  "box": {
+    "name": "box1_70x15.5x43_1kg",
+    "size": [
+      0.7,
+      0.155,
+      0.43
+    ],
+    "mass": 1.0
+  },
+  "spacing": 1.161,
+  "keys": {
+    "lift": "r",
+    "putdown": "f",
+    "fwd": "w",
+    "back": "s",
+    "left": "a",
+    "right": "d",
+    "rot_cw": "q",
+    "rot_ccw": "e"
+  },
+  "units": {
+    "lift": {
+      "key": "r",
+      "start_hub": "S0",
+      "end_hub": "S1",
+      "frames": 271,
+      "max_joint_step": 0.088
+    },
+    "putdown": {
+      "key": "f",
+      "start_hub": "S1",
+      "end_hub": "S0",
+      "frames": 266,
+      "max_joint_step": 0.083
+    },
+    "fwd": {
+      "key": "w",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 153,
+      "max_joint_step": 0.12
+    },
+    "back": {
+      "key": "s",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 153,
+      "max_joint_step": 0.12
+    },
+    "left": {
+      "key": "a",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 183,
+      "max_joint_step": 0.086
+    },
+    "right": {
+      "key": "d",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 183,
+      "max_joint_step": 0.086
+    },
+    "rot_cw": {
+      "key": "q",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 183,
+      "max_joint_step": 0.079
+    },
+    "rot_ccw": {
+      "key": "e",
+      "start_hub": "S1",
+      "end_hub": "S1",
+      "frames": 183,
+      "max_joint_step": 0.079
+    }
+  }
+}
