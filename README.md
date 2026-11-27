@@ -63,7 +63,7 @@ later; object masses are currently left unset, so set them according to your own
 - [ ] HH-Bench official specifications (object masses, success criteria, evaluation scripts)
 - [ ] Training code
 - [ ] Pretrained weights
-- [ ] Sim2sim deployment code
+- [ ] Sim2real deployment code
 
 ## Citation
 
