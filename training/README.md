@@ -2,7 +2,9 @@
 
 This folder trains the two-robot box-carry policy used in the [keyboard sim2sim demo](../sim2sim/): two Unitree G1
 robots (Dex3 hands fixed as fists) lift, carry and put down a box together, following a reference built from team skill
-units (lift, put down, step forward / backward / left / right, turn).
+units (lift, put down, step forward / backward / left / right, turn). The hand model used in training has little
+effect and needs no separate training: the same policy runs with either rubber hands or Dex3 hands in the sim2sim
+demo.
 
 Each robot runs the same policy on its own observations. The policy is a frozen
 [SONIC](https://github.com/NVlabs/GR00T-WholeBodyControl) tracking model, which proposes a base action from the
