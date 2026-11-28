@@ -60,8 +60,8 @@ later; object masses are currently left unset, so set them according to your own
 
 - [x] HH-Bench (preliminary)
 - [x] Keyboard sim2sim demo (two-robot box carry)
-- [ ] HH-Bench official specifications (object masses, success criteria, evaluation scripts)
 - [x] Training code (two-robot box carry)
+- [ ] HH-Bench official specifications (object masses, success criteria, evaluation scripts)
 - [ ] Sim2real deployment code
 
 ## Citation
