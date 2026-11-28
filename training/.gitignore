@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# training / play outputs
+outputs/
+outputs_play/
+wandb/
+scripts/exports/
+checkpoint*.pt
+*.mp4

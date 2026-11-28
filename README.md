@@ -23,7 +23,6 @@
 <p align="center">
   <a href="https://heaveho-humanoid.github.io/"><img src="https://img.shields.io/badge/Project-Page-2f6db5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2611.22275"><img src="https://img.shields.io/badge/arXiv-2611.22275-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
-  <img src="https://img.shields.io/badge/Code-coming%20Dec%202026-18202c?style=for-the-badge&logo=github&logoColor=white" alt="Code (coming by the end of December 2026)">
 </p>
 
 <p align="center">
@@ -31,10 +30,11 @@
 </p>
 
 > [!NOTE]
-> **Code release:** we plan to release the code by the end of December 2026. Watch or star this repository to get notified.
-> A preliminary version of HH-Bench is already available in [`hh_bench/`](hh_bench/).
-> A keyboard-driven sim2sim demo of two-robot box carrying is available in [`sim2sim/`](sim2sim/).
-> In the meantime, videos of all real-world and simulated experiments are on the [project page](https://heaveho-humanoid.github.io/).
+> - [`training/`](training/): training code for the two-robot box-carry policy (SONIC + residual, MAPPO).
+> - [`sim2sim/`](sim2sim/): a keyboard-driven sim2sim demo of two-robot box carrying.
+> - [`hh_bench/`](hh_bench/): a preliminary version of HH-Bench.
+>
+> Videos of all real-world and simulated experiments are on the [project page](https://heaveho-humanoid.github.io/).
 
 ## Abstract
 
@@ -61,8 +61,7 @@ later; object masses are currently left unset, so set them according to your own
 - [x] HH-Bench (preliminary)
 - [x] Keyboard sim2sim demo (two-robot box carry)
 - [ ] HH-Bench official specifications (object masses, success criteria, evaluation scripts)
-- [ ] Training code
-- [ ] Pretrained weights
+- [x] Training code (two-robot box carry)
 - [ ] Sim2real deployment code
 
 ## Citation

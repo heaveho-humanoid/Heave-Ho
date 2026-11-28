@@ -1,0 +1,37 @@
+hydra:
+  run:
+    dir: ./outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}-${task.name}-${algo.name}
+  job:
+    chdir: true
+
+headless: true
+exp_name: ${oc.select:task.name,test}-${oc.select:algo.name,none}
+
+app:
+  headless: ${..headless}
+  enable_cameras: ${..eval_render}
+
+total_frames: 1_000_000_000   # iterations = total_frames / (num_envs x 2 robots x train_every)
+eval_render: false
+eval_interval: 200   # >0: run a from-start eval every N iters during training and log eval/* to wandb
+eval_max_steps: 1000   # periodic eval episode length (steps), capped at task.max_episode_length
+save_interval: 400
+keep_last_ckpts: 3   # keep only the newest N checkpoint_{i}.pt on disk (checkpoint_final always kept); <=0 keeps all
+seed: 0
+checkpoint_path: null
+vecnorm: ${oc.select:algo.vecnorm,train}
+
+camera_follow: true
+
+wandb:
+  name: ${..exp_name}/${now:%m-%d}_${now:%H-%M}
+  job_type: train
+  project: heaveho
+  entity: null   # your wandb entity (null = your default)
+  mode: disabled # set to 'online' to log to wandb
+  tags: []
+
+defaults:
+  - task: G1/box_carry
+  - algo: mappo_roa_train
+  - _self_

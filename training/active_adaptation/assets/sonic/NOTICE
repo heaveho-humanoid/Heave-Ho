@@ -1,0 +1,4 @@
+sonic_release_g1_dyn.pt holds the released weights of NVIDIA GEAR SONIC (https://github.com/NVlabs/GR00T-WholeBodyControl):
+the G1 encoder and the g1_dyn decoder, copied tensor-for-tensor into a PyTorch state dict (values unchanged).
+
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License (see LICENSE in this folder).
